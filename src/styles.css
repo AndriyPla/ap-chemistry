@@ -65,3 +65,26 @@ body{background:radial-gradient(circle at 80% -10%,#164b2e 0,transparent 34%),va
 .thermochem-preview{display:block;margin:auto;width:min(100%,816px)}
 .thermochem-preview img{display:block;width:100%;height:auto;border-radius:4px}
 @media(max-width:900px){.blue-sheet-controls{min-width:0}}
+
+.unit6-practice-link{border:1px solid var(--line);white-space:normal;text-align:center;color:var(--gold)}
+.released-practice .ap-practice-title{margin:0}
+.released-question{max-width:730px;padding-bottom:1.25rem}
+.released-topline{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem}
+.released-topline .ap-mcq-tag{justify-self:auto}
+.released-topline button{margin-left:auto;border:1px solid #b6d8c2;background:#fff;color:#14532d}
+.released-topline button[aria-pressed=true]{background:#dcfce7}
+.released-question h2{margin:.85rem 0 .25rem;color:var(--ap-ink);font-size:clamp(1.45rem,4vw,2rem)}
+.released-question p{color:var(--ap-ink);line-height:1.5}
+.released-question .released-topics,.released-question .released-source,.released-notes small{color:#426351;font-size:.86rem}
+.released-cta{display:inline-block;color:#fff;background:#166534;border-radius:7px;padding:.72rem .9rem;font-weight:700;text-decoration:none}
+.released-cta:hover{background:#14532d;color:#fff}
+.released-notes{display:block;margin:1.15rem 0 .8rem;font-weight:700}
+.released-notes small{font-weight:400}
+.released-notes textarea{display:block;width:100%;margin-top:.4rem;background:white;border:1px solid #b6d8c2;border-radius:7px;padding:.7rem;resize:vertical}
+.released-scoring{border:1px solid #b6d8c2;background:#f0fdf4;border-radius:7px;padding:.7rem .85rem}
+.released-scoring summary{cursor:pointer;font-weight:700}
+.released-scoring a{display:inline-block;margin:.6rem 0 0}
+.released-scoring a,.released-source a{color:#14532d}
+.released-jump{justify-self:center}
+.released-jump select{max-width:100%;background:#fff;border:1px solid #b6d8c2}
+@media(max-width:760px){.released-bottom .ap-bottom-actions button:first-child{display:inline-block}.released-bottom .ap-bottom-actions{gap:4px}.released-bottom .ap-bottom-actions button{padding:6px 8px}.released-jump select{font-size:12px;padding:4px}}

@@ -10,6 +10,20 @@ describe('student workflows',()=>{
  it('opens a printable Unit 2 Blue Sheet and exposes eight resize handles',()=>{location.hash='/blue-sheet';const view=render(<App/>);expect(screen.getByLabelText('Unit 2 printable blue sheet')).toBeInTheDocument();fireEvent.click(screen.getByRole('button',{name:/periodic table/i}));expect(view.container.querySelectorAll('.resize-handle')).toHaveLength(8)});
  it('opens the Unit 6 PDF from the Blue Sheet selector',()=>{location.hash='/blue-sheet';render(<App/>);fireEvent.change(screen.getByLabelText('AP Chemistry unit'),{target:{value:'6'}});expect(location.hash).toBe('#/blue-sheet/6');expect(screen.getByRole('heading',{name:'Thermochemistry Blue Sheet'})).toBeInTheDocument();expect(screen.getByRole('link',{name:'Download PDF'}).getAttribute('href')).toMatch(/assets\/unit6\/thermochemistry-blue-sheet\.pdf$/);expect(screen.getByRole('img',{name:/Preview of the one-page Thermochemistry/i})).toBeInTheDocument()});
  it('opens the Unit 6 Blue Sheet from a direct link',()=>{location.hash='/blue-sheet/6';render(<App/>);expect(screen.getByLabelText('AP Chemistry unit')).toHaveValue('6');expect(screen.getByRole('link',{name:'Open / Print PDF'})).toHaveAttribute('target','_blank')});
+ it('links to official Unit 6 practice from the blue sheet',()=>{location.hash='/blue-sheet/6';render(<App/>);expect(screen.getByRole('link',{name:'Practice released AP questions'})).toHaveAttribute('href','#/practice/released/6')});
+ it('shows released questions with matched scoring, navigation, and per-question notes',()=>{
+  location.hash='/practice/released/6';render(<App/>);
+  expect(screen.getByRole('heading',{name:'Unit 6 Thermochemistry Practice'})).toBeInTheDocument();
+  expect(screen.getByRole('link',{name:/Open official question PDF/})).toHaveAttribute('href','https://apcentral.collegeboard.org/media/pdf/ap26-frq-chemistry.pdf#page=3');
+  const scoring=screen.getByText('Check the official scoring guide');fireEvent.click(scoring);expect(scoring.closest('details')).toHaveAttribute('open');
+  expect(screen.getByText(/Open scoring guidelines for 2026/)).toHaveAttribute('href','https://apcentral.collegeboard.org/media/pdf/ap26-sg-chemistry.pdf#page=2');
+  fireEvent.change(screen.getByRole('textbox',{name:/Scratch work/}),{target:{value:'q = mcΔT'}});
+  fireEvent.click(screen.getByRole('button',{name:'Mark for Review'}));fireEvent.click(screen.getByRole('button',{name:'Next'}));
+  expect(screen.getByRole('textbox',{name:/Scratch work/})).toHaveValue('');
+  expect(scoring).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button',{name:'Back'}));expect(screen.getByRole('textbox',{name:/Scratch work/})).toHaveValue('q = mcΔT');
+  expect(screen.getByRole('button',{name:'Marked for Review'})).toHaveAttribute('aria-pressed','true');
+ });
  it('offers concept and AP practice for topics and the whole unit',()=>{location.hash='/unit/2';render(<App/>);expect(screen.getAllByRole('button',{name:'Practice Concepts'})).toHaveLength(8);expect(screen.getAllByRole('button',{name:/Practice AP/})).toHaveLength(8)});
  it('opens the focused AP-style practice player without an empty stimulus placeholder',()=>{location.hash='/practice/ap/2.1';const view=render(<App/>);expect(screen.getByText(/Question 1 of/)).toBeInTheDocument();expect(screen.getByRole('button',{name:/Mark for Review/})).toBeInTheDocument();expect(screen.getByRole('button',{name:/Highlights & Notes/})).toBeInTheDocument();expect(view.container.querySelector('.ap-stimulus')).not.toBeInTheDocument()});
  it('shows the candidate diagrams required by AP bank question 107',()=>{location.hash='/practice/ap/2.5';render(<App/>);for(let i=0;i<6;i++)fireEvent.click(screen.getByRole('button',{name:'Next'}));expect(screen.getByRole('img',{name:/five candidate electron-dot diagrams/i})).toBeInTheDocument();expect(screen.getByText(/Which candidate correctly represents N₂/)).toBeInTheDocument()});
