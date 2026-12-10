@@ -1,12 +1,21 @@
-import { useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { units } from '../content/config';
 
-export function BlueSheetPage({navigate}:{navigate:(path:string)=>void}){
- const [unit,setUnit]=useState('2');
+const unit6Pdf = `${import.meta.env.BASE_URL}assets/unit6/thermochemistry-blue-sheet.pdf`;
+const unit6Preview = `${import.meta.env.BASE_URL}assets/unit6/thermochemistry-blue-sheet.png`;
+
+export function BlueSheetPage({navigate,unit='2'}:{navigate:(path:string)=>void;unit?:string}){
  return <main id="main" className="page blue-sheet-page"><nav className="crumbs"><button onClick={()=>navigate('/')}>All units</button><span>/</span><span>Blue Sheet</span></nav>
-  <header className="blue-sheet-head"><div><p className="eyebrow">ONE-SIDED TEST NOTES</p><h1>Blue Sheet Builder</h1><p>Select a unit, then copy the most useful formulas, diagrams, memory shortcuts, and solution steps onto one 8.5 × 11 inch page.</p></div><div className="blue-sheet-controls"><label>AP Chemistry unit<select value={unit} onChange={e=>setUnit(e.target.value)}>{units.map(([n,title])=><option key={n} value={n}>{n}. {title}</option>)}</select></label><button className="primary" disabled={unit!=='2'} onClick={()=>window.print()}>Print / Save PDF</button></div></header>
-  {unit==='2'?<Unit2BlueSheet/>:<section className="sheet-unavailable"><p className="eyebrow">COMING LATER</p><h2>Unit {unit} is not built yet</h2><p>The selector is ready, but this site currently contains reviewed lesson and practice content only for Unit 2. The Blue Sheet will unlock here when that unit is added.</p></section>}
+  <header className="blue-sheet-head"><div><p className="eyebrow">ONE-SIDED TEST NOTES</p><h1>Blue Sheet Builder</h1><p>Select a unit, then copy the most useful formulas, diagrams, memory shortcuts, and solution steps onto one 8.5 × 11 inch page.</p></div><div className="blue-sheet-controls"><label>AP Chemistry unit<select value={unit} onChange={e=>navigate(e.target.value==='2'?'/blue-sheet':`/blue-sheet/${e.target.value}`)}>{units.map(([n,title])=><option key={n} value={n}>{n}. {title}</option>)}</select></label>{unit==='6'?<a className="primary thermochem-pdf-link" href={unit6Pdf} target="_blank" rel="noopener">Open / Print PDF</a>:<button className="primary" disabled={unit!=='2'} onClick={()=>window.print()}>Print / Save PDF</button>}</div></header>
+  {unit==='2'?<Unit2BlueSheet/>:unit==='6'?<Unit6BlueSheet/>:<section className="sheet-unavailable"><p className="eyebrow">COMING LATER</p><h2>Unit {unit} is not built yet</h2><p>Blue Sheets are currently available for Units 2 and 6.</p></section>}
  </main>
+}
+
+function Unit6BlueSheet(){
+ return <section className="thermochem-sheet" aria-labelledby="thermochem-title">
+  <header><div><p className="eyebrow">UNIT 6 · TOPICS 6.1–6.9</p><h2 id="thermochem-title">Thermochemistry Blue Sheet</h2><p>One letter-size page covering heat transfer, calorimetry, phase changes, reaction enthalpy, and Hess’s law.</p></div><a className="thermochem-pdf-link" href={unit6Pdf} download>Download PDF</a></header>
+  <a className="thermochem-preview" href={unit6Pdf} target="_blank" rel="noopener" aria-label="Open the Unit 6 PDF"><img src={unit6Preview} width="1190" height="1540" alt="Preview of the one-page Thermochemistry Blue Sheet, topics 6.1 through 6.9"/></a>
+ </section>
 }
 
 function Unit2BlueSheet(){return <section className="blue-sheet-paper" aria-label="Unit 2 printable blue sheet">

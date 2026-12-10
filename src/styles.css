@@ -55,3 +55,13 @@ body{background:radial-gradient(circle at 80% -10%,#164b2e 0,transparent 34%),va
 .unit-practice-launch button,.help-bar button,.next-row button,.builder-actions button,.model-controls button,.alloy-actions button:not(.primary){background:#0c2a1b}
 .ap-practice-shell{--ap-blue:#168341;--ap-pale:#dcfce7;--ap-ink:#12351f;background:#f7fff9}.ap-tools button:hover,.ap-tools button[aria-pressed=true]{background:#bbf7d0}.ap-progress span.visited{background:#63b77f}.ap-mcq-tag{background:#168341}.ap-question-toolbar>button.is-marked{color:#27653d}.ap-question-timer{color:#176b38}.ap-question-count{background:#14532d!important}.ap-mini-calc output{background:#e7f8ed}.ap-formula-stimulus,.ap-text-stimulus{background:#f0fdf4;border-color:#b6d8c2}.ap-text-stimulus span{color:#247648}
 @media print{.blue-sheet-paper{background:#147a3d!important}}
+
+.thermochem-pdf-link{display:inline-flex;justify-content:center;align-items:center;border-radius:8px;padding:.75rem 1rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.thermochem-sheet{max-width:960px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:clamp(14px,3vw,28px)}
+.thermochem-sheet>header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.thermochem-sheet>header h2{margin:.2rem 0;font-size:clamp(1.25rem,3vw,2rem)}
+.thermochem-sheet>header p:not(.eyebrow){margin:.3rem 0;color:var(--muted)}
+.thermochem-sheet>header .thermochem-pdf-link{border:1px solid var(--line);color:inherit}
+.thermochem-preview{display:block;margin:auto;width:min(100%,816px)}
+.thermochem-preview img{display:block;width:100%;height:auto;border-radius:4px}
+@media(max-width:900px){.blue-sheet-controls{min-width:0}}
