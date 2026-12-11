@@ -146,3 +146,4 @@ footer{border-top:1px solid var(--line);padding:34px 5vw;display:flex;justify-co
 .dashboard-midterm h2{font-size:1.25rem;margin:0}
 .dashboard-midterm p{color:var(--muted);margin:.25rem 0 0}
 @media(max-width:400px){.site-header nav .blue-sheet-nav{display:none}}
+@media(max-width:520px){.hero h1{font-size:clamp(2rem,9vw,3rem);overflow-wrap:anywhere}}
