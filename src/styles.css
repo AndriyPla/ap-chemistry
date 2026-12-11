@@ -106,3 +106,9 @@ footer{border-top:1px solid var(--line);padding:34px 5vw;display:flex;justify-co
 .quizlet-review iframe{margin-top:1.15rem;width:100%;height:505px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .blue-sheet-controls button.unit6-practice-link{background:var(--surface);cursor:pointer}
 .quizlet-review h2{scroll-margin-top:100px}
+.quizlet-picker{display:flex;flex-direction:column;gap:.35rem;max-width:29rem;margin:0 0 1rem;font-weight:700}
+.quizlet-picker select{width:100%;min-width:0;font-weight:500}
+.feature-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem}
+.feature-secondary{padding:.82rem 1.05rem;border:1px solid var(--line);background:var(--surface);color:var(--accent);border-radius:var(--radius);cursor:pointer;font-weight:750}
+.feature-secondary:hover{background:var(--surface-2)}
+.unit-card[aria-current=true]{box-shadow:inset 4px 0 var(--accent);outline:2px solid var(--accent);outline-offset:-2px}

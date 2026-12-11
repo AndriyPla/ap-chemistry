@@ -1,9 +1,15 @@
-import { cleanup,render,screen,fireEvent } from '@testing-library/react';
+import { cleanup,render,screen,fireEvent, within } from '@testing-library/react';
 import { afterEach,describe,expect,it } from 'vitest';
 import App from '../App';
 afterEach(cleanup);
 describe('student workflows',()=>{
- it('opens Unit 2 and a lesson without exposing scores or login',()=>{location.hash='/';render(<App/>);fireEvent.click(screen.getByRole('button',{name:/explore active unit 2/i}));expect(screen.getByText(/Compound Structure/)).toBeInTheDocument();expect(screen.queryByText(/log in|score:/i)).not.toBeInTheDocument();fireEvent.click(screen.getAllByRole('button',{name:'Learn'})[0]);expect(screen.getByText('Learning objectives')).toBeInTheDocument()});
+ it('opens Unit 2 and a lesson without exposing scores or login',()=>{location.hash='/';render(<App/>);fireEvent.click(screen.getByRole('button',{name:/^open unit/i}));expect(screen.getByText(/Compound Structure/)).toBeInTheDocument();expect(screen.queryByText(/log in|score:/i)).not.toBeInTheDocument();fireEvent.click(screen.getAllByRole('button',{name:'Learn'})[0]);expect(screen.getByText('Learning objectives')).toBeInTheDocument()});
+ it('features Unit 6 on the homepage',()=>{
+  location.hash='/';render(<App/>);
+  fireEvent.click(screen.getByRole('button',{name:/Explore active Unit 6/i}));
+  expect(location.hash).toBe('#/blue-sheet/6');
+  expect(screen.getByRole('heading',{name:'Thermochemistry Blue Sheet'})).toBeInTheDocument();
+ });
  it('opens the periodic table and exposes element details',()=>{location.hash='/';render(<App/>);fireEvent.click(screen.getAllByRole('button',{name:/periodic table/i}).at(-1)!);expect(screen.getByLabelText('Interactive periodic table')).toBeInTheDocument();fireEvent.click(screen.getByRole('button',{name:'Copper, atomic number 29, atomic mass 63.546'}));expect(screen.getByText('Atomic number 29')).toBeInTheDocument()});
  it('checks an alloy particle-structure model',()=>{location.hash='/practice/2.4';render(<App/>);fireEvent.click(screen.getByRole('radio',{name:/Pure metal/}));fireEvent.click(screen.getByRole('button',{name:'Check structure'}));expect(screen.getByText(/Correct. Only copper atoms/)).toBeInTheDocument()});
  it('provides three visual guides on every Unit 2 lesson',()=>{for(const topic of ['2.1','2.2','2.3','2.4','2.5','2.6','2.7']){location.hash=`/learn/${topic}`;const view=render(<App/>);expect(view.container.querySelectorAll('.step-visual')).toHaveLength(3);view.unmount()}});
@@ -29,6 +35,30 @@ describe('student workflows',()=>{
   fireEvent.change(screen.getByLabelText('AP Chemistry unit'),{target:{value:'4'}});
   expect(container.querySelector('iframe')).toBeNull();
   expect(screen.getByRole('link',{name:/Open the set on Quizlet/})).toHaveAttribute('href',expect.stringContaining('1150038036'));
+ });
+ it('has three public Quizlet sets for every unit',()=>{
+  for (const n of ['1','2','3','4','5','6','7','8','9']) {
+   location.hash=`/blue-sheet/${n}`;
+   const view=render(<App/>);
+   expect(within(screen.getByLabelText('Quizlet set')).getAllByRole('option')).toHaveLength(3);
+   view.unmount();
+  }
+ });
+ it('changes the direct link without loading Quizlet, then swaps the active frame',()=>{
+  location.hash='/blue-sheet/6';const {container}=render(<App/>);
+  const picker=screen.getByLabelText('Quizlet set');
+  fireEvent.change(picker,{target:{value:'847976340'}});
+  expect(container.querySelector('iframe')).toBeNull();
+  expect(screen.getByRole('link',{name:/Open the set on Quizlet/})).toHaveAttribute('href',expect.stringContaining('847976340'));
+  fireEvent.click(screen.getByRole('button',{name:'Study here with Quizlet'}));
+  const firstFrame=screen.getByTitle(/Heat capacity and calorimetry/);
+  expect(firstFrame).toHaveAttribute('src','https://quizlet.com/847976340/flashcards/embed');
+  fireEvent.change(picker,{target:{value:'1135304346'}});
+  expect(firstFrame).not.toBeInTheDocument();
+  expect(container.querySelectorAll('iframe')).toHaveLength(1);
+  expect(container.querySelector('iframe')).toHaveAttribute('src','https://quizlet.com/1135304346/flashcards/embed');
+  fireEvent.click(screen.getByRole('button',{name:'Hide Quizlet cards'}));
+  expect(container.querySelector('iframe')).toBeNull();
  });
  it('links to official Unit 6 practice from the blue sheet',()=>{location.hash='/blue-sheet/6';render(<App/>);expect(screen.getByRole('link',{name:'Practice released AP questions'})).toHaveAttribute('href','#/practice/released/6')});
  it('shows released questions with matched scoring, navigation, and per-question notes',()=>{
