@@ -1,0 +1,443 @@
+{
+  "1": [
+    "Atomic Structure & Properties",
+    4,
+    "Track the unit: grams → moles → particles. For trends, explain effective nuclear charge and distance.",
+    [
+      [
+        "Moles and molar mass",
+        "n = m/M; N = nNₐ; Nₐ = 6.022 × 10²³ mol⁻¹. M is molar mass in g/mol. Multiply formula units by the subscript to count a particular atom."
+      ],
+      [
+        "Isotope mass spectra",
+        "Peak position (m/z) gives isotope mass for singly charged ions; relative intensity gives abundance. Average mass = Σ(fraction × isotope mass). Normalize peak heights if they don’t sum to 100%.",
+        "isotope"
+      ],
+      [
+        "Composition of pure substances",
+        "Mass % element = 100 × (subscript × atomic mass)/formula mass. Empirical formula: % → g (assume 100 g) → mol → divide by smallest → whole numbers. Molecular multiplier = actual molar mass / empirical formula mass."
+      ],
+      [
+        "Composition of mixtures",
+        "A pure compound has a fixed composition; a mixture can vary. Component mass % = 100m_component/m_total. For an element in a mixture, sum each component’s mass times its elemental mass fraction."
+      ],
+      [
+        "Electron configuration",
+        "Fill low-energy orbitals first, max 2 opposite-spin e⁻ per orbital, one per equal-energy orbital before pairing. For transition-metal cations remove highest n first (4s before 3d). Example: Fe²⁺ = [Ar]3d⁶."
+      ],
+      [
+        "Photoelectron spectroscopy",
+        "Higher binding energy = harder to remove (generally inner electrons). Compare peak areas for relative electron counts. Check axis direction. KE_electron = hν − binding energy."
+      ],
+      [
+        "Periodic trends",
+        "Across →: effective nuclear charge generally rises, radius shrinks, ionization energy and electronegativity generally rise. Down ↓: more shells → larger radius and generally lower IE and EN. Isoelectronic: more protons → smaller radius. A large successive IE jump follows removal of all valence electrons. IE exceptions: B < Be (higher-energy 2p), O < N (paired 2p).",
+        "trend"
+      ],
+      [
+        "Valence electrons and ionic compounds",
+        "Group 1/2 → +1/+2; group 17/16 commonly → −1/−2 for monatomic ions. Charge balances in empirical formulas; e.g., Al³⁺ + O²⁻ → Al₂O₃ (2:3 ratio). Cations are smaller than parent atoms; anions larger."
+      ]
+    ]
+  ],
+  "2": [
+    "Compound Structure & Properties",
+    4,
+    "Count electrons → check formal charges → count domains → decide shape and net dipole.",
+    [
+      [
+        "Types of bonding",
+        "Ionic: attraction between oppositely charged ions. Covalent: shared electrons; larger electronegativity difference gives a more polar bond. Metallic: cations held together by delocalized electrons."
+      ],
+      [
+        "Bond force and potential energy",
+        "Minimum = equilibrium bond length; well depth = energy needed to separate atoms. Shorter distances: repulsion; longer: attraction. Higher bond order usually means shorter, stronger bonds for the same atoms.",
+        "well"
+      ],
+      [
+        "Ionic solid structure",
+        "Ions form a repeating lattice. Higher charges and shorter ion separation generally increase lattice attractions. Solid: ions fixed; molten/aqueous: mobile ions conduct. Shifting layers can make like charges repel → brittle."
+      ],
+      [
+        "Metals and alloys",
+        "Mobile electrons conduct; planes can slide while metallic bonding persists. Substitutional alloy: similar-size atoms replace metal atoms. Interstitial alloy: smaller atoms fill gaps. Both can hinder layer motion."
+      ],
+      [
+        "Lewis structures",
+        "Count valence e⁻ (+ for anions, − for cations); connect skeleton, fill outer octets, then center; form multiple bonds if needed. H gets 2 e⁻; B often 6; period 3+ may exceed 8."
+      ],
+      [
+        "Resonance and formal charge",
+        "FC = valence e⁻ − lone e⁻ − bond lines. Sum FC = overall charge. Favor full octets, smaller charge separation, and negative FC on more electronegative atoms. Resonance moves electrons, not atoms; real bonds can have intermediate bond order."
+      ],
+      [
+        "VSEPR, hybridization and polarity",
+        "Each bond group or lone pair = 1 domain. 2 = sp; 3 = sp²; 4 = sp³. Lone pairs compress bond angles. Polar bonds can cancel in symmetric molecules (CO₂); in H₂O they add.",
+        "vsepr"
+      ]
+    ]
+  ],
+  "3": [
+    "Substances & Mixtures",
+    7,
+    "Gas laws: Kelvin. Concentration: liters. Beer–Lambert: interpolate within the calibration range.",
+    [
+      [
+        "Intermolecular forces",
+        "London forces: all species; larger polarizability/contact area usually strengthens them. Polar molecules also have dipole–dipole; H bonded to N/O/F can H-bond to an appropriate lone pair. Ion–dipole: ions in polar solvents. Stronger IMF → higher boiling point, lower vapor pressure. Intermolecular = between particles; bonding = within a molecule."
+      ],
+      [
+        "Properties of solids",
+        "Ionic: brittle; conducts molten or dissolved. Metallic: conducts, malleable. Molecular: generally low melting and poor conduction. Covalent network: generally high melting and hard (graphite is a conducting exception)."
+      ],
+      [
+        "Solids, liquids and gases",
+        "Solid: close particles vibrate in fixed positions. Liquid: close particles slide past one another. Gas: far apart, rapid random motion. A phase change alters attractions, not molecular identity."
+      ],
+      [
+        "Ideal gas law",
+        "PV = nRT; T(K) = °C + 273.15. Use R = 0.08206 L·atm/(mol·K) with atm and L. Pᵢ = XᵢP_total; for gas over water subtract water vapor pressure. Density = PM/RT."
+      ],
+      [
+        "Kinetic molecular theory",
+        "Average translational KE ∝ absolute temperature. At the same T, lighter gases move faster: uᵣₘₛ = √(3RT/M), with M in kg/mol and R in J/(mol·K). Pressure comes from collisions with container walls."
+      ],
+      [
+        "Real gas deviations",
+        "Closest to ideal at high T, low P. Attractions can lower observed pressure; at very high compression finite particle volume raises it relative to the ideal prediction."
+      ],
+      [
+        "Solutions and mixtures",
+        "M = n/V_solution (L); M₁V₁ = M₂V₂ for dilution without reaction. Mole fraction Xᵢ = nᵢ/n_total."
+      ],
+      [
+        "Particle views of solutions",
+        "Ionic solutes separate into stoichiometric numbers of hydrated ions. Water’s O points toward cations, H toward anions. Soluble molecular nonelectrolytes remain intact."
+      ],
+      [
+        "Separation techniques",
+        "Filtration: insoluble solid from liquid. Distillation: volatility differences. Chromatography: stronger attraction to stationary phase → travels less; R_f = distance spot / distance solvent front."
+      ],
+      [
+        "Solubility",
+        "Similar solute–solvent attractions favor mixing. For gases in liquids, solubility usually increases with gas partial pressure and decreases with temperature; solids do not all share the same temperature trend."
+      ],
+      [
+        "Spectroscopy and regions",
+        "Absorption matches a quantized energy gap. Microwave → rotation; IR → vibration; UV/visible → electronic transitions."
+      ],
+      [
+        "Photons",
+        "c = λν; E = hν = hc/λ. Shorter λ → higher frequency and energy. Convert nm to m; multiply by Nₐ for energy per mole."
+      ],
+      [
+        "Beer–Lambert law",
+        "A = εbc = −log₁₀(T); T = I/I₀ as a fraction. Hold path length and λ constant; blank instrument and use calibration slope = εb.",
+        "beer"
+      ]
+    ]
+  ],
+  "4": [
+    "Chemical Reactions",
+    5,
+    "Balance atoms and charge. Convert to moles before using any coefficient ratio.",
+    [
+      [
+        "Evidence of reaction",
+        "Look for new substances: precipitate, gas from reaction, sustained color change or energy change. Observations support a reaction; boiling or mixing alone is not proof."
+      ],
+      [
+        "Net ionic equations",
+        "Balance molecular equation; split soluble strong electrolytes (aq); leave solids, gases, liquids and weak electrolytes intact; cancel spectators. Example: Ag⁺(aq) + Cl⁻(aq) → AgCl(s)."
+      ],
+      [
+        "Particle representations",
+        "Count particles and check coefficients, charges and phases. Spectators remain as separated ions; a precipitate appears as a repeating solid cluster, not loose ions."
+      ],
+      [
+        "Physical vs. chemical change",
+        "Physical: composition unchanged (melting, many dissolutions). Chemical: atoms rearrange into new species (bonding changes). Mass and net charge are conserved."
+      ],
+      [
+        "Reaction stoichiometry",
+        "n = m/M or Molarity × V(L). Limiter: smallest n_available/ν. Product mol = limiter mol × product/reactant coefficient ratio. % yield = 100 × actual/theoretical. Excess left = initial − consumed.",
+        "mole"
+      ],
+      [
+        "Intro to titration",
+        "At equivalence, n₁/ν₁ = n₂/ν₂ (use balanced coefficients; not always M₁V₁ = M₂V₂). Endpoint = observed indicator or signal change; equivalence = stoichiometric point."
+      ],
+      [
+        "Reaction types",
+        "Precipitation → insoluble ionic solid. Acid/base → proton transfer. Redox → oxidation numbers change. Nitrates, group 1 and NH₄⁺ salts generally soluble; AgCl, BaSO₄ and most carbonates (except group 1/NH₄⁺) are poorly soluble."
+      ],
+      [
+        "Brønsted–Lowry acids and bases",
+        "Acid donates H⁺; base accepts H⁺. Conjugates differ by exactly one H⁺. Strong acid + strong base: H₃O⁺ + OH⁻ → 2H₂O. Weak acid example: HA + OH⁻ → A⁻ + H₂O."
+      ],
+      [
+        "Oxidation and reduction",
+        "Oxidation loses e⁻ (number rises); reduction gains e⁻. Oxidizing agent is reduced. Free element = 0, monatomic ion = charge, O usually −2, H usually +1. Half-reactions: balance other atoms, O with H₂O, H with H⁺, charge with e⁻; in base add OH⁻ to cancel H⁺. Equalize e⁻ before adding."
+      ]
+    ]
+  ],
+  "5": [
+    "Kinetics",
+    6,
+    "Do not use overall coefficients as rate-law exponents. Only an elementary step allows that shortcut.",
+    [
+      [
+        "Reaction rates",
+        "For aA → bB: rate = −(1/a)Δ[A]/Δt = (1/b)Δ[B]/Δt. Instantaneous = tangent slope; average = secant slope. Usually M/s."
+      ],
+      [
+        "Experimental rate laws",
+        "Rate = k[A]ᵐ[B]ⁿ. Isolate one concentration: m = log(rate₂/rate₁)/log([A]₂/[A]₁). Total order = m+n. k units = M^(1−order)/s."
+      ],
+      [
+        "Concentration versus time",
+        "Pick the linearized plot. Equal half-lives regardless of concentration identify first order.",
+        "orders"
+      ],
+      [
+        "Elementary steps",
+        "For an elementary step only, exponents equal its reactant coefficients. Molecularity counts reacting particles in that step, e.g., A + B is bimolecular."
+      ],
+      [
+        "Collision model",
+        "Reaction needs sufficient energy and proper orientation. Higher T raises the fraction above Eₐ and k; more concentration raises collision frequency."
+      ],
+      [
+        "Reaction energy profiles",
+        "Eₐ(forward) = peak − reactants; reverse barrier = peak − products; ΔH = products − reactants. Peaks mark transition states; valleys between peaks are intermediates."
+      ],
+      [
+        "Reaction mechanisms",
+        "Steps must sum to the overall equation. Intermediates are made then consumed; a catalyst is consumed then regenerated. Neither appears in the net equation."
+      ],
+      [
+        "Mechanism and rate law",
+        "A slow first step gives its elementary rate law directly. The mechanism must match the observed rate law and the net reaction; agreement supports it, not proof."
+      ],
+      [
+        "Fast pre-equilibrium",
+        "For fast A + B ⇌ I, K ≈ [I]/([A][B]). If slow step uses I, substitute [I] = K[A][B] into its rate law to eliminate the intermediate."
+      ],
+      [
+        "Multistep energy profiles",
+        "Count peaks for steps. Read each local barrier from its preceding valley to its peak. A larger local barrier generally makes that step slower under comparable conditions; don’t just pick the tallest absolute peak.",
+        "profile"
+      ],
+      [
+        "Catalysis",
+        "Alternate mechanism lowers activation barriers in both directions. It does not change ΔH, K or equilibrium composition. Homogeneous: same phase; heterogeneous: different phase (often a surface)."
+      ]
+    ]
+  ],
+  "6": [
+    "Thermochemistry",
+    4,
+    "1000 J = 1 kJ. Use q = mcΔT for changing T and q = nΔH for a phase change. ΔT is the same in °C and K.",
+    [
+      [
+        "Endothermic and exothermic",
+        "System = what you study. Endothermic: q_system > 0 (heat in), surroundings cool. Exothermic: q_system < 0 (heat out), surroundings warm."
+      ],
+      [
+        "Energy diagrams",
+        "ΔH = H_products − H_reactants; Eₐ = peak − start for the direction of interest. A catalyst lowers Eₐ but does not change ΔH.",
+        "exoendo"
+      ],
+      [
+        "Heat transfer and equilibrium",
+        "Heat flows from hot to cold through particle collisions until both reach a shared final temperature. In an insulated setup, q_hot + q_cold = 0. Equal heat magnitudes do not imply equal changes in temperature."
+      ],
+      [
+        "Heat capacity and calorimetry",
+        "q = mcΔT = CΔT; ΔT = T_f − T_i. Water: c = 4.184 J/(g·°C). Use total solution mass. Coffee cup: q_rxn = −(q_solution + q_cup) = ΔH at constant pressure. Bomb: q_rxn = −C_calΔT = ΔU at constant volume (PV work only). Heat loss makes a measured exotherm less negative."
+      ],
+      [
+        "Phase-change energy",
+        "Slopes: q = mcΔT. Plateaus: q = nΔH_phase (T constant). Melting, vaporizing, or subliming: q > 0; reverse changes release heat. Add heat for all steps.",
+        "heating"
+      ],
+      [
+        "Reaction enthalpy",
+        "At constant pressure, qₚ = ΔH (PV work only). q_rxn = (n/ν)ΔH_rxn, where n is the reacting or formed amount and ν its balanced coefficient. Find the limiting reactant; include phases."
+      ],
+      [
+        "Bond enthalpies",
+        "ΔH_rxn ≈ ΣD(bonds broken) − ΣD(bonds formed). Breaking costs energy, forming releases it. Draw structures and count bonds × coefficients. Average bond enthalpies refer to gas-phase bonds."
+      ],
+      [
+        "Standard enthalpies of formation",
+        "ΔH°_rxn = ΣνΔH°_f(products) − ΣνΔH°_f(reactants). ΔH°_f forms 1 mol from standard-state elements; fractional coefficients are fine. Standard-state elements have ΔH°_f = 0."
+      ],
+      [
+        "Hess’s law",
+        "Reverse a step → change its ΔH sign. Scale a step → multiply ΔH by that factor. Add steps and cancel matching species/phases to get the exact target. Example: A → B = −50 kJ and C → B = −20 kJ; A → C = −30 kJ."
+      ]
+    ]
+  ],
+  "7": [
+    "Equilibrium",
+    6,
+    "Write the balanced equation first. Q and K use the same expression; only K requires equilibrium.",
+    [
+      [
+        "Dynamic equilibrium",
+        "Forward rate = reverse rate. Concentrations stay constant, but aren’t necessarily equal. An equilibrium can be reached from either direction in a closed system."
+      ],
+      [
+        "Direction of reversible reactions",
+        "Initially, all reactants → net forward; all products → net reverse. With both present, use Q vs. K. At equilibrium both reactions continue."
+      ],
+      [
+        "Reaction quotient and constant",
+        "For aA + bB ⇌ cC + dD: Q = [C]ᶜ[D]ᵈ/([A]ᵃ[B]ᵇ). Omit pure solids/liquids; use partial pressures for Kₚ. Use equilibrium values for K."
+      ],
+      [
+        "Calculate K",
+        "Substitute equilibrium concentrations or pressures. If initial and one equilibrium value are given, get the remaining values using coefficient-linked changes. Keep K_c and Kₚ conventions separate."
+      ],
+      [
+        "Size of K",
+        "K ≫ 1 favors products; K ≪ 1 favors reactants; K ~ 1 often means appreciable amounts of both. A large K does not imply a fast reaction."
+      ],
+      [
+        "Manipulating K",
+        "Reverse → 1/K; multiply coefficients by n → Kⁿ; add equations → multiply K values. K changes only with temperature for the same reaction."
+      ],
+      [
+        "Equilibrium concentrations",
+        "I: initial, C: ±νx, E: I+C. Put equilibrium row into K and solve. Reject roots giving negative amounts; check approximations (e.g., x < 5% of the term neglected)."
+      ],
+      [
+        "Equilibrium representations",
+        "Particle diagrams: compare counts per volume for Q; slopes flatten on concentration-time plots when equilibrium is reached. Rate plots converge to a common, generally nonzero rate."
+      ],
+      [
+        "Le Châtelier shifts",
+        "Add reactant → tends right; reduce volume → favors fewer gas moles (no shift if equal). Heat can be treated as a reactant for endo, product for exo. Catalyst only speeds equilibration."
+      ],
+      [
+        "Use Q to predict shifts",
+        "Compare the instantaneous Q after a disturbance to K. At fixed T, no K change. Inert gas at constant V does not change reactant/product partial pressures.",
+        "qk"
+      ],
+      [
+        "Solubility equilibria",
+        "CaF₂(s) ⇌ Ca²⁺ + 2F⁻: Kₛₚ = [Ca²⁺][F⁻]² = s(2s)² in pure water. Qₛₚ > Kₛₚ → precipitates; < → unsaturated. Convert concentrations after mixing using total volume."
+      ],
+      [
+        "Common-ion effect",
+        "An ion already in solution generally lowers molar solubility. Example: with initial [F⁻] = C, Kₛₚ = s(C+2s)². If 2s ≪ C, approximate s ≈ Kₛₚ/C²."
+      ]
+    ]
+  ],
+  "8": [
+    "Acids & Bases",
+    5,
+    "Mixing strong acid/base with a weak partner? Do mole stoichiometry first, then equilibrium.",
+    [
+      [
+        "Acids, bases and pH",
+        "Acid donates H⁺; base accepts H⁺. K_w = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25 °C. pH = −log[H₃O⁺]; pOH = −log[OH⁻]; pH+pOH = 14.00 at 25 °C."
+      ],
+      [
+        "Strong acid/base pH",
+        "Complete dissociation: [H₃O⁺] or [OH⁻] comes from stoichiometry. HCl, HBr, HI, HNO₃, HClO₄ and first H⁺ of H₂SO₄ are strong. Ba(OH)₂ yields 2 OH⁻ per formula unit dissolved."
+      ],
+      [
+        "Weak acid/base equilibria",
+        "Kₐ = [H₃O⁺][A⁻]/[HA]; K_b = [BH⁺][OH⁻]/[B]. Use ICE; x ≈ √(K·C) if x/C ≤ 5%. % ionization = 100x/C. Conjugate pair: KₐK_b = K_w."
+      ],
+      [
+        "Acid/base mixtures and salts",
+        "Neutralize first with a mole table. Excess strong species determines pH unless extremely dilute. Conjugate of weak acid is basic (A⁻ + H₂O ⇌ HA + OH⁻); conjugate of weak base is acidic."
+      ],
+      [
+        "Titration curves",
+        "Weak acid + strong base: start with Kₐ; before equivalence buffer; at half-equivalence pH = pKₐ; at equivalence conjugate base gives pH > 7 at 25 °C; after equivalence use excess OH⁻. Weak base + strong acid: equivalence pH < 7; strong/strong = 7.",
+        "titration"
+      ],
+      [
+        "Molecular structure and acid strength",
+        "Stabilizing the conjugate anion increases acidity. Across a period, greater electronegativity helps; down the hydrohalogen group, weaker H–X bond dominates. For related oxyacids, more O generally strengthens acid via induction/resonance."
+      ],
+      [
+        "pH relative to pKₐ",
+        "pH < pKₐ → protonated form dominates; pH > pKₐ → deprotonated form dominates; equal → equal concentrations."
+      ],
+      [
+        "Buffers",
+        "Weak acid + its conjugate base (or weak base + conjugate acid). A⁻ consumes added strong acid; HA consumes added strong base. Resists pH change until one component is depleted."
+      ],
+      [
+        "Henderson–Hasselbalch",
+        "pH = pKₐ + log([A⁻]/[HA]). Moles work in the same final volume. Apply after reaction with added acid/base; not when a partner is exhausted."
+      ],
+      [
+        "Buffer capacity",
+        "Best buffering near pH = pKₐ; useful range ≈ pKₐ ± 1. More total buffer moles → more acid/base can be absorbed; dilution keeps ratio similar but reduces capacity per liter."
+      ],
+      [
+        "pH and solubility",
+        "Acid often increases solubility of salts with basic anions by consuming them (e.g., CO₃²⁻). Removing an aqueous ion pulls dissolution right; watch for added common ions."
+      ]
+    ]
+  ],
+  "9": [
+    "Thermodynamics & Electrochemistry",
+    6,
+    "Use Kelvin and consistent J/kJ. Anode = oxidation in both cell types; electrons go anode → cathode.",
+    [
+      [
+        "Entropy and dispersal",
+        "ΔS tracks how many arrangements are accessible. Usually S(g) > S(l) > S(s) for the same substance. More gas particles generally raises S; mixing, heating and phase changes to more mobile phases generally raise S."
+      ],
+      [
+        "Standard entropy change",
+        "ΔS° = ΣνS°(products) − ΣνS°(reactants). Standard elemental entropies aren’t zero at 298 K. For a reversible phase change at its transition temperature, ΔS = ΔH_transition/T."
+      ],
+      [
+        "Gibbs energy and favorability",
+        "ΔG = ΔH − TΔS. At fixed T,P: ΔG < 0 → forward favored; > 0 → reverse; = 0 → equilibrium. Use ΔG° for standard-state reactants/products.",
+        "signs"
+      ],
+      [
+        "Thermodynamics versus kinetics",
+        "A favorable reaction can be too slow to observe because of a high barrier. A catalyst changes rates, not ΔG, ΔG° or K."
+      ],
+      [
+        "Free energy and equilibrium",
+        "ΔG° = −RT ln K; ΔG = ΔG° + RT ln Q. K > 1 ↔ ΔG° < 0. At equilibrium Q = K and ΔG = 0 (not necessarily ΔG°)."
+      ],
+      [
+        "Free energy of dissolution",
+        "Compare the energy cost of breaking solute/solvent attractions with energy released forming new ones; also account for entropy. Dissolution can be favorable despite ΔH > 0 if TΔS is large enough."
+      ],
+      [
+        "Coupled reactions",
+        "Add ΔG values after scaling/reversing component reactions; ΔG_total < 0 makes the linked process favorable. Coupled equations must share a pathway or intermediate, not just be added on paper."
+      ],
+      [
+        "Galvanic and electrolytic cells",
+        "Anode: oxidation; cathode: reduction. Galvanic: spontaneous, anode −, cathode +. Electrolytic: power supply drives nonspontaneous reaction, anode +, cathode −. Salt bridge: anions → anode, cations → cathode in a galvanic cell.",
+        "cell"
+      ],
+      [
+        "Cell potential and free energy",
+        "E°_cell = E°_red(cathode) − E°_red(anode); never scale E° by coefficients. ΔG° = −nFE°; n = balanced mol e⁻ per mol reaction; F ≈ 96,485 C/mol e⁻. Positive E° means favorable at standard conditions."
+      ],
+      [
+        "Nonstandard cell potential",
+        "E = E° − (RT/nF)ln Q. Q < 1 raises E above E°; Q > 1 lowers it. As a galvanic cell runs toward equilibrium, E falls to 0. Omit pure solids, liquids and electrons from Q."
+      ],
+      [
+        "Electrolysis and Faraday’s law",
+        "Charge (C) = I(A)t(s); mol e⁻ = charge/F; use half-reaction ratio to get mol product, then mass. Example: Cu²⁺ + 2e⁻ → Cu, so 1 mol Cu per 2 mol e⁻."
+      ]
+    ]
+  ]
+}
