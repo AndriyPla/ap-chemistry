@@ -142,3 +142,7 @@ footer{border-top:1px solid var(--line);padding:34px 5vw;display:flex;justify-co
 .midterm-feedback p{margin:.2rem 0 0}
 .midterm-question-nav{margin-top:1rem}
 .midterm-extra a{text-decoration:none}
+.dashboard-midterm{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin:0 0 2rem;padding:clamp(15px,3vw,22px);border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.dashboard-midterm h2{font-size:1.25rem;margin:0}
+.dashboard-midterm p{color:var(--muted);margin:.25rem 0 0}
+@media(max-width:400px){.site-header nav .blue-sheet-nav{display:none}}

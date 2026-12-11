@@ -1,14 +1,21 @@
 import { cleanup,render,screen,fireEvent, within } from '@testing-library/react';
 import { afterEach,describe,expect,it } from 'vitest';
 import App from '../App';
+import { homeFeature } from '../content/homeFeature';
 afterEach(cleanup);
 describe('student workflows',()=>{
  it('opens Unit 2 and a lesson without exposing scores or login',()=>{location.hash='/';render(<App/>);fireEvent.click(screen.getByRole('button',{name:/^open unit/i}));expect(screen.getByText(/Compound Structure/)).toBeInTheDocument();expect(screen.queryByText(/log in|score:/i)).not.toBeInTheDocument();fireEvent.click(screen.getAllByRole('button',{name:'Learn'})[0]);expect(screen.getByText('Learning objectives')).toBeInTheDocument()});
- it('features Unit 6 on the homepage',()=>{
+ it('features the configured resource and keeps Unit 6 accessible',()=>{
   location.hash='/';render(<App/>);
-  fireEvent.click(screen.getByRole('button',{name:/Explore active Unit 6/i}));
+  expect(screen.getByRole('heading',{level:1,name:homeFeature.kind==='midterm'?'AP Chemistry Midterm':'Thermochemistry'})).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button',{name:/Unit 6 Blue Sheet/}));
   expect(location.hash).toBe('#/blue-sheet/6');
   expect(screen.getByRole('heading',{name:'Thermochemistry Blue Sheet'})).toBeInTheDocument();
+ });
+ it('opens the midterm from the primary navigation',()=>{
+  location.hash='/';render(<App/>);
+  fireEvent.click(within(screen.getByRole('navigation',{name:'Primary'})).getByRole('button',{name:'Midterm'}));
+  expect(screen.getByRole('heading',{name:'Units 1–6 study hub'})).toBeInTheDocument();
  });
  it('opens the periodic table and exposes element details',()=>{location.hash='/';render(<App/>);fireEvent.click(screen.getAllByRole('button',{name:/periodic table/i}).at(-1)!);expect(screen.getByLabelText('Interactive periodic table')).toBeInTheDocument();fireEvent.click(screen.getByRole('button',{name:'Copper, atomic number 29, atomic mass 63.546'}));expect(screen.getByText('Atomic number 29')).toBeInTheDocument()});
  it('checks an alloy particle-structure model',()=>{location.hash='/practice/2.4';render(<App/>);fireEvent.click(screen.getByRole('radio',{name:/Pure metal/}));fireEvent.click(screen.getByRole('button',{name:'Check structure'}));expect(screen.getByText(/Correct. Only copper atoms/)).toBeInTheDocument()});
