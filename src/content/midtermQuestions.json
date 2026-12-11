@@ -1,0 +1,338 @@
+{
+  "1": [
+    [
+      "1.1",
+      "A 0.250 mol sample of Al₂O₃ contains how many oxygen atoms?",
+      "4.52 × 10²³",
+      "1.51 × 10²³",
+      "9.03 × 10²³",
+      "6.02 × 10²³",
+      "Each formula unit has 3 O atoms. Multiply 0.250 × 3 × 6.022 × 10²³."
+    ],
+    [
+      "1.2",
+      "A mass spectrum for singly charged ions has peaks at m/z 63 (70%) and m/z 65 (30%). What average mass follows?",
+      "63.6 u",
+      "64.0 u",
+      "64.4 u",
+      "65.0 u",
+      "Use the weighted average: (0.70)(63) + (0.30)(65) = 63.6 u."
+    ],
+    [
+      "1.3",
+      "A pure compound has 2.40 g C and 0.600 g H. What is its empirical formula?",
+      "CH₃",
+      "CH",
+      "CH₂",
+      "C₂H₃",
+      "The amounts are about 0.200 mol C and 0.595 mol H, a 1:3 ratio."
+    ],
+    [
+      "1.5",
+      "A neutral atom has configuration [Ar] 3d¹⁰ 4s². Which configuration results when it forms a 2+ cation?",
+      "[Ar] 3d¹⁰",
+      "[Ar] 3d⁸ 4s²",
+      "[Ar] 3d⁹ 4s¹",
+      "[Ar] 3d¹⁰ 4s²",
+      "Remove the two highest-n electrons, both from 4s, before 3d."
+    ],
+    [
+      "1.6",
+      "A PES spectrum has the expected peak groups for a neutral atom with configuration 1s² 2s² 2p⁶ 3s¹. Which subshell has the largest peak area?",
+      "2p",
+      "1s",
+      "2s",
+      "3s",
+      "Peak area tracks the number of electrons in the subshell. There are six 2p electrons, more than in any other subshell."
+    ],
+    [
+      "1.7",
+      "O²⁻, F⁻, Na⁺ and Mg²⁺ each have ten electrons. Which is smallest?",
+      "Mg²⁺",
+      "O²⁻",
+      "Na⁺",
+      "F⁻",
+      "With equal electron counts, Mg²⁺ has the greatest nuclear charge, so it draws the electrons in most strongly."
+    ]
+  ],
+  "2": [
+    [
+      "2.1",
+      "Which statement best describes bonding in solid copper?",
+      "Metal cations are held together by delocalized valence electrons.",
+      "Electrons are shared exclusively in discrete Cu₂ molecules.",
+      "Mobile copper cations carry electric current through an immobile electron lattice.",
+      "Permanent molecular dipoles lock copper atoms into place.",
+      "Metallic bonding involves delocalized electrons throughout the solid. These mobile electrons carry current."
+    ],
+    [
+      "2.2",
+      "On a bond-energy curve, molecule X has its minimum at 110 pm and −450 kJ/mol; molecule Y has its minimum at 140 pm and −270 kJ/mol. Separated atoms define zero. How does the X bond compare?",
+      "Shorter and stronger",
+      "Shorter and weaker",
+      "Longer and stronger",
+      "Longer and weaker",
+      "The x-coordinate of the minimum is equilibrium bond length. A deeper well requires more energy to dissociate."
+    ],
+    [
+      "2.3",
+      "Why does molten MgCl₂ conduct electricity while solid MgCl₂ does not?",
+      "The ions can move through the melt.",
+      "The ions become neutral atoms on melting.",
+      "Melting creates free electrons as the charge carriers.",
+      "MgCl₂ molecules move through the melt without dissociating.",
+      "In the solid, the lattice locks ions in place. In the melt, charged ions are mobile and can carry current."
+    ],
+    [
+      "2.4",
+      "A small amount of carbon occupies gaps in an iron lattice. Which model describes the alloy?",
+      "Interstitial alloy",
+      "Substitutional alloy",
+      "Ionic crystal",
+      "Molecular solid",
+      "Interstitial atoms occupy gaps rather than replacing host atoms; they can hinder slip between metal layers."
+    ],
+    [
+      "2.6",
+      "In one valid nitrate resonance contributor, N is single-bonded to two O atoms and double-bonded to the third. What is the formal charge of N?",
+      "+1",
+      "0",
+      "−1",
+      "+2",
+      "N has five valence electrons, no lone-pair electrons and four bond lines: FC = 5 − 0 − 4 = +1."
+    ],
+    [
+      "2.7",
+      "Which molecule has a net permanent dipole: CO₂, BF₃, CH₄, or NH₃?",
+      "NH₃",
+      "CO₂",
+      "BF₃",
+      "CH₄",
+      "NH₃ is trigonal pyramidal, so its polar N–H bonds do not cancel. The other three have symmetric bond arrangements."
+    ]
+  ],
+  "3": [
+    [
+      "3.1",
+      "Ethanol and dimethyl ether have the same molecular formula. Why is ethanol’s boiling point higher?",
+      "Neighboring ethanol molecules can hydrogen-bond to one another.",
+      "Ethanol contains stronger covalent bonds that must break to boil.",
+      "Dimethyl ether has no dispersion forces.",
+      "Only ethanol has polar bonds.",
+      "Ethanol has an O–H bond and an O lone pair to hydrogen-bond between molecules. Boiling does not require breaking covalent bonds."
+    ],
+    [
+      "3.4",
+      "A gas is collected over water at 760 torr total pressure. Water vapor pressure is 24 torr. What is the pressure of the dry gas?",
+      "736 torr",
+      "760 torr",
+      "784 torr",
+      "24 torr",
+      "For a mixture, the partial pressures add: P_gas = 760 − 24 = 736 torr."
+    ],
+    [
+      "3.5",
+      "Two sealed containers hold He and Ne at the same temperature. How do their particles compare?",
+      "Same average translational kinetic energy; He moves faster on average.",
+      "He has greater average kinetic energy and moves faster.",
+      "Same average speed; Ne has greater average kinetic energy.",
+      "Ne moves faster because it is more massive.",
+      "Temperature fixes average translational kinetic energy. At equal T, lower-mass He has a higher average speed."
+    ],
+    [
+      "3.7",
+      "What volume of 0.800 M NaCl stock is needed to make 200.0 mL of 0.100 M NaCl?",
+      "25.0 mL",
+      "16.0 mL",
+      "40.0 mL",
+      "160 mL",
+      "The amount of solute is conserved in dilution: V₁ = (0.100)(200.0)/0.800 = 25.0 mL."
+    ],
+    [
+      "3.9",
+      "Two dyes are separated on the same chromatography strip. The solvent front moved 8.0 cm. Dye A moved 2.0 cm and B moved 6.0 cm. Which dye has the stronger relative preference for the stationary phase?",
+      "A, which has Rf = 0.25",
+      "B, which has Rf = 0.75",
+      "A, which has Rf = 4.0",
+      "Both have the same preference because the solvent front is the same.",
+      "A traveled less with the mobile phase, so it has the smaller Rf (2.0/8.0) and greater relative retention."
+    ],
+    [
+      "3.13",
+      "In the Beer–Lambert linear range, a solution absorbs 0.32 at 0.040 M. What is the expected absorbance at 0.060 M with the same cuvette and wavelength?",
+      "0.48",
+      "0.21",
+      "0.32",
+      "0.64",
+      "At fixed path length and wavelength, A is proportional to c. 0.32 × (0.060/0.040) = 0.48."
+    ]
+  ],
+  "4": [
+    [
+      "4.2",
+      "Aqueous barium nitrate and sodium sulfate are mixed. What is the net ionic equation?",
+      "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+      "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)",
+      "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(aq)",
+      "Ba(NO₃)₂(aq) → Ba²⁺(aq) + 2NO₃⁻(aq)",
+      "BaSO₄ is insoluble. Sodium and nitrate remain aqueous spectators."
+    ],
+    [
+      "4.3",
+      "A particle diagram for 2A + B → A₂B starts with 7 A particles and 4 B particles. What remains after all possible reaction occurs?",
+      "3 A₂B, 1 A and 1 B",
+      "4 A₂B and 3 A",
+      "3 A₂B and 1 B only",
+      "3 A₂B and 1 A only",
+      "Three complete reaction groups use six A and three B, leaving one of each reactant."
+    ],
+    [
+      "4.5",
+      "For 2CO + O₂ → 2CO₂, 0.60 mol CO reacts with 0.25 mol O₂. What is the theoretical amount of CO₂?",
+      "0.50 mol",
+      "0.60 mol",
+      "0.25 mol",
+      "0.85 mol",
+      "O₂ limits: 0.25 mol O₂ can use only 0.50 mol CO and make 0.50 mol CO₂."
+    ],
+    [
+      "4.6",
+      "A 25.00 mL sample of Ba(OH)₂ requires 30.00 mL of 0.1000 M HCl to reach equivalence. What was the concentration of Ba(OH)₂?",
+      "0.06000 M",
+      "0.1200 M",
+      "0.03000 M",
+      "0.2400 M",
+      "HCl delivers 0.003000 mol H⁺. Each Ba(OH)₂ supplies two OH⁻, so the sample held 0.001500 mol / 0.02500 L = 0.06000 M."
+    ],
+    [
+      "4.8",
+      "For NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, which pair is the acid and its conjugate base, in that order?",
+      "H₂O and OH⁻",
+      "NH₃ and NH₄⁺",
+      "NH₄⁺ and OH⁻",
+      "H₂O and NH₄⁺",
+      "Water donates H⁺ to NH₃ and becomes OH⁻. Ammonia is the base in the forward reaction."
+    ],
+    [
+      "4.9",
+      "In Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), which reactant is the oxidizing agent?",
+      "Cu²⁺",
+      "Zn",
+      "Zn²⁺",
+      "Cu",
+      "Cu²⁺ is reduced by gaining electrons, so it oxidizes Zn and is the oxidizing agent."
+    ]
+  ],
+  "5": [
+    [
+      "5.1",
+      "For 2N₂O₅ → 4NO₂ + O₂, O₂ forms at 0.015 M/s. At what rate is N₂O₅ disappearing?",
+      "0.030 M/s",
+      "0.015 M/s",
+      "0.0075 M/s",
+      "0.060 M/s",
+      "Two moles of N₂O₅ disappear for each mole of O₂ that forms."
+    ],
+    [
+      "5.2",
+      "Doubling [A] at fixed [B] quadruples the initial rate. Doubling [B] at fixed [A] does not change it. What is the rate law?",
+      "rate = k[A]²",
+      "rate = k[A][B]",
+      "rate = k[A]²[B]",
+      "rate = k[B]²",
+      "A factor of four from doubling A means second order in A. The lack of response to B means zero order in B."
+    ],
+    [
+      "5.3",
+      "A first-order reactant starts at 0.80 M and has a half-life of 12 min. What concentration remains after 36 min?",
+      "0.10 M",
+      "0.40 M",
+      "0.20 M",
+      "0.27 M",
+      "Three half-lives passed: 0.80 → 0.40 → 0.20 → 0.10 M."
+    ],
+    [
+      "5.5",
+      "A reaction mixture is heated without changing its initial concentrations. What best explains the increase in the rate constant?",
+      "A greater fraction of collisions have enough energy to overcome the barrier.",
+      "Heating makes the activation energy of the same pathway zero.",
+      "All collisions now produce products.",
+      "The higher temperature changes the stoichiometric coefficients.",
+      "At higher temperature the energy distribution shifts; more collisions meet the energy requirement for reaction."
+    ],
+    [
+      "5.9",
+      "A proposed mechanism is A + B ⇌ I (fast equilibrium), followed by I + B → P (slow). What rate law does it predict?",
+      "rate = k′[A][B]²",
+      "rate = k′[A][B]",
+      "rate = k′[I]²",
+      "rate = k′[A]²[B]",
+      "Rate of the slow elementary step is k[I][B]. The fast equilibrium gives [I] = K[A][B], so rate = kK[A][B]²."
+    ],
+    [
+      "5.11",
+      "An exothermic reaction is run with and without a catalyst. Both runs start at the same concentrations and temperature. What changes in the catalyzed run?",
+      "A lower-barrier pathway speeds the reaction without changing ΔH.",
+      "Both ΔH and the equilibrium constant become larger.",
+      "The catalyst increases the equilibrium amount of product.",
+      "Only the reverse rate changes.",
+      "A catalyst changes the mechanism, not the reactant and product energies or the equilibrium position."
+    ]
+  ],
+  "6": [
+    [
+      "6.2",
+      "On an enthalpy diagram, reactants are at 35 kJ/mol, products at 10 kJ/mol, and the transition state at 80 kJ/mol. What are ΔH and forward Eₐ?",
+      "−25 kJ/mol and 45 kJ/mol",
+      "+25 kJ/mol and 45 kJ/mol",
+      "−25 kJ/mol and 70 kJ/mol",
+      "+45 kJ/mol and 25 kJ/mol",
+      "ΔH = 10 − 35 = −25. The forward barrier starts at the reactants: 80 − 35 = 45."
+    ],
+    [
+      "6.3",
+      "In an insulated container, 50.0 g of water at 70.0 °C is mixed with 100.0 g of water at 25.0 °C. Neglect the container. What is the final temperature?",
+      "40.0 °C",
+      "47.5 °C",
+      "55.0 °C",
+      "32.5 °C",
+      "With equal specific heats, mass-weight the temperatures: (50 × 70 + 100 × 25)/150 = 40.0 °C."
+    ],
+    [
+      "6.4",
+      "A solution of mass 100.0 g warms by 5.00 °C when 0.0250 mol of a reactant is consumed. Use c = 4.184 J/(g·°C) and ignore the cup. What is q for the reaction per mole consumed?",
+      "−83.7 kJ/mol",
+      "+83.7 kJ/mol",
+      "−2.09 kJ/mol",
+      "+2.09 kJ/mol",
+      "The solution gains 2.092 kJ, so the reaction loses that amount. Divide −2.092 kJ by 0.0250 mol."
+    ],
+    [
+      "6.5",
+      "A 1.00 mol block of ice starts at 0 °C. How much heat is needed to melt it and then warm the liquid to 20.0 °C? Use ΔHfus = 6.01 kJ/mol, m = 18.0 g, and c = 4.184 J/(g·°C).",
+      "7.52 kJ",
+      "6.01 kJ",
+      "1.51 kJ",
+      "4.50 kJ",
+      "Add 6.01 kJ for melting and 18.0 × 4.184 × 20.0 / 1000 = 1.51 kJ for warming the liquid."
+    ],
+    [
+      "6.7",
+      "For H₂(g) + Cl₂(g) → 2HCl(g), average bond enthalpies are H–H = 436, Cl–Cl = 243, and H–Cl = 431 kJ/mol. Estimate ΔH for the reaction as written.",
+      "−183 kJ",
+      "+183 kJ",
+      "+248 kJ",
+      "−248 kJ",
+      "Break one H–H and one Cl–Cl, and form two H–Cl: 436 + 243 − 2(431) = −183 kJ."
+    ],
+    [
+      "6.9",
+      "A → B has ΔH = −55 kJ, and C → B has ΔH = −18 kJ. What is ΔH for A → C?",
+      "−37 kJ",
+      "−73 kJ",
+      "+37 kJ",
+      "+73 kJ",
+      "Reverse C → B to get B → C (+18 kJ), then add it to A → B: −55 + 18 = −37 kJ."
+    ]
+  ]
+}

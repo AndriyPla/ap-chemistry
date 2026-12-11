@@ -60,6 +60,32 @@ describe('student workflows',()=>{
   fireEvent.click(screen.getByRole('button',{name:'Hide Quizlet cards'}));
   expect(container.querySelector('iframe')).toBeNull();
  });
+ it('opens the midterm from the homepage and limits guide and practice selectors to Units 1–6',()=>{
+  location.hash='/';render(<App/>);
+  fireEvent.click(screen.getByRole('button',{name:'Midterm study hub'}));
+  expect(location.hash).toBe('#/midterm');
+  expect(screen.getByRole('heading',{name:'Units 1–6 study hub'})).toBeInTheDocument();
+  const guides=screen.getByLabelText('Study guide unit');
+  expect(within(guides).getAllByRole('option')).toHaveLength(6);
+  expect(within(screen.getByLabelText('Practice scope')).getAllByRole('option')).toHaveLength(7);
+  expect(screen.getByLabelText('Jump to question').querySelectorAll('option')).toHaveLength(36);
+  fireEvent.change(guides,{target:{value:'6'}});
+  expect(screen.getByRole('link',{name:'Open printable Unit 6 PDF'})).toHaveAttribute('href',expect.stringContaining('thermochemistry-blue-sheet.pdf'));
+  expect(within(screen.getByLabelText('Quizlet set')).getByRole('option',{name:'Heat capacity and calorimetry'})).toBeInTheDocument();
+ });
+ it('checks a midterm answer, preserves feedback on back, and resets practice when scope changes',()=>{
+  location.hash='/midterm';render(<App/>);
+  fireEvent.click(screen.getByRole('radio',{name:/4.52 × 10²³/}));
+  fireEvent.click(screen.getByRole('button',{name:'Check answer'}));
+  expect(screen.getByRole('status')).toHaveTextContent('Correct.');
+  fireEvent.click(screen.getByRole('button',{name:'Next'}));
+  expect(screen.getByText(/Question 2 \/ 36/)).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button',{name:'Back'}));
+  expect(screen.getByRole('status')).toHaveTextContent('Correct.');
+  fireEvent.change(screen.getByLabelText('Practice scope'),{target:{value:'6'}});
+  expect(screen.queryByRole('status')).not.toBeInTheDocument();
+  expect(screen.getByText(/Question 1 \/ 6/)).toBeInTheDocument();
+ });
  it('links to official Unit 6 practice from the blue sheet',()=>{location.hash='/blue-sheet/6';render(<App/>);expect(screen.getByRole('link',{name:'Practice released AP questions'})).toHaveAttribute('href','#/practice/released/6')});
  it('shows released questions with matched scoring, navigation, and per-question notes',()=>{
   location.hash='/practice/released/6';render(<App/>);

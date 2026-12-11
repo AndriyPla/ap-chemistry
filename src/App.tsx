@@ -4,6 +4,7 @@ import { LessonView } from './components/LessonView';
 import { PracticeView } from './components/PracticeView';
 import { APPracticeView } from './components/APPracticeView';
 import { PeriodicTableWindow } from './components/PeriodicTableWindow';
+import { MidtermPage } from './components/MidtermPage';
 import { BlueSheetPage } from './components/BlueSheetPage';
 import { ReleasedThermochemistryPractice } from './components/ReleasedThermochemistryPractice';
 import type { TopicId } from './content/types';
@@ -12,7 +13,7 @@ const getPath=()=>location.hash.slice(1)||'/';
 export default function App(){const [path,setPath]=useState(getPath),[periodicOpen,setPeriodicOpen]=useState(false);useEffect(()=>{const f=()=>setPath(getPath());addEventListener('hashchange',f);return()=>removeEventListener('hashchange',f)},[]);const navigate=(p:string)=>{location.hash=p;setPath(p);if(typeof scrollTo==='function')scrollTo({top:0,behavior:typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})};
  if(path==='/practice/released/6')return <ReleasedThermochemistryPractice navigate={navigate}/>;
  const blueSheet=path.match(/^\/blue-sheet(?:\/([1-9]))?$/);const ap=path.match(/^\/practice\/ap\/(2(?:\.[1-7])?)$/);if(ap)return <APPracticeView scope={ap[1] as TopicId|'2'} navigate={navigate}/>;
- const concepts=path.match(/^\/practice\/concepts\/(2(?:\.[1-7])?)$/),m=path.match(/^\/(learn|practice)\/(2\.[1-7])/);let content;if(concepts)content=<PracticeView topic={concepts[1] as TopicId|'2'} navigate={navigate}/>;else if(m)content=m[1]==='learn'?<LessonView topic={m[2] as TopicId} navigate={navigate}/>:<PracticeView topic={m[2] as TopicId} navigate={navigate}/>;else if(path==='/unit/2')content=<UnitDashboard navigate={navigate}/>;else if(blueSheet)content=<BlueSheetPage navigate={navigate} unit={blueSheet[1]}/>;else content=<Dashboard navigate={navigate}/>;
+ const concepts=path.match(/^\/practice\/concepts\/(2(?:\.[1-7])?)$/),m=path.match(/^\/(learn|practice)\/(2\.[1-7])/);let content;if(concepts)content=<PracticeView topic={concepts[1] as TopicId|'2'} navigate={navigate}/>;else if(m)content=m[1]==='learn'?<LessonView topic={m[2] as TopicId} navigate={navigate}/>:<PracticeView topic={m[2] as TopicId} navigate={navigate}/>;else if(path==='/midterm')content=<MidtermPage navigate={navigate}/>;else if(path==='/unit/2')content=<UnitDashboard navigate={navigate}/>;else if(blueSheet)content=<BlueSheetPage navigate={navigate} unit={blueSheet[1]}/>;else content=<Dashboard navigate={navigate}/>;
  return <><header className="site-header"><button className="brand" onClick={()=>navigate('/')}><span>AP Chemistry</span><small>By AP</small></button><nav aria-label="Primary"><button onClick={()=>navigate('/')}>Units</button><button onClick={()=>navigate('/blue-sheet/6')}>Unit 6</button><button onClick={()=>navigate('/blue-sheet/6')}>Blue Sheet</button><button className="periodic-trigger" aria-expanded={periodicOpen} onClick={()=>setPeriodicOpen(v=>!v)}><span aria-hidden="true">⚛</span> Periodic table</button></nav></header>{periodicOpen&&<PeriodicTableWindow onClose={()=>setPeriodicOpen(false)}/>} {content}<footer><strong>AP Chemistry</strong><span>Independent learning and practice resource. Not affiliated with or endorsed by the College Board.</span><span>No accounts. No scores. No tracking.</span></footer></>}
 function Dashboard({navigate}:{navigate:(p:string)=>void}){
  return <main id="main" className="page">
@@ -23,6 +24,7 @@ function Dashboard({navigate}:{navigate:(p:string)=>void}){
    <div className="feature-actions">
     <button className="primary" onClick={()=>navigate('/blue-sheet/6')}>Explore active Unit 6 <span>→</span></button>
     <button className="feature-secondary" onClick={()=>navigate('/practice/released/6')}>Practice released questions</button>
+    <button className="feature-secondary" onClick={()=>navigate('/midterm')}>Midterm study hub</button>
    </div>
    <div className="hero-stats"><div><strong>9</strong><span>thermochemistry topics</span></div><div><strong>7</strong><span>released-question exercises</span></div><div><strong>3</strong><span>Quizlet sets per unit</span></div></div>
   </header>
